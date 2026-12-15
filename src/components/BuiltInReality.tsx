@@ -142,9 +142,9 @@ export const BuiltInReality: React.FC = () => {
       problem:
         'Ticket orders, shared inventory, and physical gate scans must stay consistent under concurrent use. Entry gates also need local operation when the central network is unavailable.',
       architecture:
-        'Hybrid Golang microservices (Gin, SQLC, PostgreSQL) combined with an autonomous on-premise Linux Edge Gateway. MQTT broker manages bidirectional telemetry. Redis distributed mutexes and PostgreSQL row-level locks (SELECT FOR UPDATE) serialize validations.',
+        'Hybrid Golang microservices (PostgreSQL 17, Redis, RabbitMQ quorum queues & 3-tier TTL/DLQ) combined with an autonomous Linux Edge Gateway (gRPC + MQTT + HTTP sync) and React/TypeScript operational portals, deployed via Jenkins & Harbor Docker pipelines and Nginx reverse proxy.',
       ownership:
-        'My implementation scope: Golang backend services, edge caching and synchronization, and OTA-facing API endpoints. The architecture above describes the wider platform; delivery also involved frontend, infrastructure, and product teammates.',
+        'Led system design and a ~10-member engineering team across Theme Park Ticketing, IoT Access Control, and POS System: Golang backend services, edge caching and synchronization, OTA-facing OpenAPI/REST endpoints, CI/CD pipelines, and DevSecOps hardening.',
       tradeoffs:
         'Local caching supports gate operation during network loss, with delayed synchronization after reconnection. Database transactions and locks protect central state, while disconnected gateways still need a clear reconciliation and duplicate-admission policy.',
       results:

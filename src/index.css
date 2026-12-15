@@ -1292,18 +1292,10 @@ footer a span { min-width: 0; overflow-wrap: anywhere; }
   .journey-scene-caption > span:last-child { display: none; }
   .journey-scene-caption > span:first-child { font-size: 0.5rem; }
   .journey-stage[data-phase='0'] .journey-scene-caption strong { display: none; }
-  .journey-focus-controls { right: 0.5rem; bottom: 0.5rem; max-width: calc(100% - 1rem); gap: 0.25rem; }
-  .journey-focus-controls button { min-width: 36px; min-height: 36px; padding: 0.45rem; font-size: 0.6rem; gap: 0.3rem; }
-  .journey-focus-controls .journey-reset-focus { padding-inline: 0.55rem; }
-  .journey-camera-return { display: none; }
-  .journey-camera-return-mobile { display: inline; }
-  .journey-focus-controls button[aria-pressed] svg { display: none; }
-  .journey-scene-marker { min-height: 30px; padding: 0.35rem 0.4rem; gap: 0.3rem; }
-  .journey-scene-marker strong { font-size: 0.65rem; }
-  .journey-scene-marker.is-node strong { font-size: 0.6rem; }
-  .journey-scene-marker.is-layer svg { display: none; }
-  .journey-footer { padding: 0.5rem; gap: 0.4rem; }
-  .journey-footer p { font-size: 0.58rem; gap: 0.3rem; }
+  .journey-scene-markers,
+  .journey-focus-controls { display: none; }
+  .journey-footer { padding: 0.5rem 0.75rem; gap: 0.4rem; justify-content: flex-end; }
+  .journey-footer p { display: none; }
   .journey-footer button { width: 30px; height: 34px; }
   .journey-fallback { padding: 1rem; }
   .journey-fallback-orbit { display: none; }
